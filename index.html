@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff5f8">
+<title>مفاجأة صغيرة ليكي 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--pink:#e98eae;--deep:#c95782;--ink:#704b5a;--soft:#fff5f8}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Cairo',Tahoma,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#ffe4ee 0,transparent 28%),radial-gradient(circle at 90% 85%,#ffe9f0 0,transparent 30%),linear-gradient(145deg,#fffafd,#fff1f6);overflow-x:hidden}
+main{width:min(720px,92%);margin:0 auto;padding:42px 0 55px;text-align:center;position:relative;z-index:1}
+.tag{display:inline-block;padding:7px 17px;border:1px solid #f5c6d6;border-radius:30px;color:#c66a8b;background:#ffffffa8;font-size:13px}
+h1{font-size:clamp(29px,7vw,48px);line-height:1.45;margin:20px 0 8px;color:#c95782}
+.intro{font-size:17px;line-height:2;color:#987281;margin:0 auto 28px}
+button{border:0;border-radius:50px;padding:15px 30px;background:linear-gradient(135deg,#efabc2,#d96e98);color:white;font:700 17px 'Cairo',sans-serif;box-shadow:0 9px 24px #d96e9845;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);box-shadow:0 13px 28px #d96e9855}
+#surprise{display:none;margin-top:34px;animation:appear .9s ease both}
+#surprise.show{display:block}
+.photo-frame{width:min(390px,100%);margin:0 auto 25px;padding:10px;background:#fff;border:1px solid #f5d5e0;border-radius:24px;box-shadow:0 15px 45px #bd789326;transform:rotate(-1deg)}
+.photo-frame img{display:block;width:100%;height:auto;border-radius:17px}
+.letter{background:#ffffffc9;border:1px solid #f5d9e3;border-radius:25px;padding:25px clamp(17px,5vw,38px);text-align:right;box-shadow:0 12px 40px #bd78931a}
+.letter p{font-size:16px;line-height:2.15;margin:0 0 17px}
+.letter p:last-child{margin-bottom:0}
+.sign{color:#ce648d;font-weight:800;text-align:center!important;font-size:20px!important;margin-top:20px!important}
+.heart{position:fixed;bottom:-30px;color:#e88eae;opacity:.42;pointer-events:none;animation:float 9s linear infinite;z-index:0}
+@keyframes float{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+footer{margin-top:30px;color:#bd8b9e;font-size:12px}
+@media(max-width:480px){main{padding-top:30px}.letter{padding:20px 17px}.letter p{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">حاجة صغيرة من قلبي ليكي 🌷</span>
+  <h1>عندي ليكي مفاجأة يا فراشتي 💗</h1>
+  <p class="intro">يمكن تكون بسيطة، بس معمولة بكل حب…<br>اضغطي هنا وشوفيها.</p>
+  <button id="openBtn" onclick="openSurprise()">افتحي مفاجأتك ❤️</button>
+
+  <section id="surprise">
+    <div class="photo-frame"><img src="rose-photo.png" alt="وردة وردية ممسوكة باليد"></div>
+    <article class="letter">
+      <p>عاوز أقولك إني بحبك، ومهما حصل مقدرش أتخيل إننا نبعد عن بعض، لأنك أجمل حاجة حصلت في حياتي. اتعودت على وجودك وروحك اللي حواليا على طول، وبقيتي جزء كبير من يومي ومن كل تفاصيل حياتي. 💗</p>
+      <p>عارف إنك مضغوطة الأيام دي، وعارف إن في حاجات كتير شاغلة بالك، بس معلش يا حبيبتي، أنا جنبك، وهنعدّي كل الضغط ده سوا، إيدينا في إيد بعض، بكل حب وبكل شغف. مش لازم تكون كل الأيام حلوة، المهم إننا نفضل مع بعض ونساند بعض في كل وقت.</p>
+      <p>حبيت أعملك المفاجأة البسيطة دي، يمكن تكون حاجة صغيرة، بس والله بحاول أسعدك وأفرحك على قد ما أقدر، وأشوف ضحكتك الحلوة اللي بتخلّي كل حاجة أحلى. 🌸</p>
+      <p>إنتِ غالية وعزيزة عليا وعلى قلبي أوي، ونفسي أعيش عمري كله أحاول أفرحك، وأكون ليكي السند والضهر والأمان، وتفضلي دايمًا عارفة إن في حد بيحبك وبيتمنى يشوفك مبسوطة ومرتاحه.</p>
+      <p>بحبك يا نور عيني، ويا رب نفضل العمر كله مع بعض، ونتجمع في الحلال قريب بإذن الله، وأقدر أحققلك كل اللي نفسك فيه، وأكون سبب في كل فرحة في قلبك.</p>
+      <p class="sign">بحبك يا فراشتي 🦋💗</p>
+    </article>
+  </section>
+  <footer>اتعملت بكل الحب 🌸</footer>
+</main>
+<script>
+function openSurprise(){
+  document.getElementById('surprise').classList.add('show');
+  document.getElementById('openBtn').textContent='المفاجأة ليكي كلها ❤️';
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'start'});
+}
+for(let i=0;i<13;i++){
+  const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✿'][i%3];
+  h.style.left=(Math.random()*100)+'vw';h.style.animationDelay=(Math.random()*9)+'s';
+  h.style.animationDuration=(7+Math.random()*7)+'s';h.style.fontSize=(14+Math.random()*16)+'px';
+  document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
